@@ -1,0 +1,1 @@
+[STIG Manager Reference Documentation](https://docs.google.com/document/d/1fxCBMZGkUj4VGjDyTxfzJeoJpbMvOmtXYbOE0k-FQB8/edit?usp=sharing)
